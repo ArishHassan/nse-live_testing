@@ -1,0 +1,33 @@
+{
+  "run": {
+    "iso": "2027-01-02T01:01:38.021Z",
+    "stamp": "2027-01-02T01-01-38-021Z",
+    "local": "2 Jan 2027, 06:31:38"
+  },
+  "timeZone": "Asia/Kolkata",
+  "url": "https://sameer-local-azure.sameersaurabh.xyz/",
+  "okStatusRange": {
+    "min": 200,
+    "max": 399
+  },
+  "expectedTexts": [
+    "MediaAnalytics",
+    "Live Feed"
+  ],
+  "markerResults": {
+    "MediaAnalytics": false,
+    "Live Feed": false
+  },
+  "errors": [
+    "Missing expected frontend marker(s): MediaAnalytics, Live Feed."
+  ],
+  "ok": false,
+  "responseMs": 925,
+  "status": 200,
+  "statusText": "OK",
+  "finalUrl": "https://dashboard.mediasignal.live/",
+  "contentType": "text/html; charset=utf-8",
+  "bodyBytes": 16754,
+  "statusOk": true,
+  "markersOk": false
+}
